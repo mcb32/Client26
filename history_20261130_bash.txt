@@ -1,0 +1,137 @@
+    1  npm install -g --unsafe-perm node-red
+    2  
+    3  bash -lc find /mnt/data -maxdepth 3 -type f | sed 's#^#/##' | head -300
+    4  cd /mnt
+    5  bash -lc find /mnt/data -maxdepth 3 -type f | sed 's#^#/##' | head -300
+    6  [200~bash -lc find /mnt/data -maxdepth 5
+    7  bash -lc find /mnt/data -maxdepth 5
+    8  bash -lc find /mnt/data -maxdepth 5 -type f | sed 's#^#/##' | head -300
+    9  cd /./.arduinoIDE/workspace-storage
+   10  cd ..
+   11  cd /.
+   12  dir
+   13  cd ..
+   14  dir
+   15  bash -lc find /mnt/data -maxdepth 5 -type f | sed 's#^#/##' | head -300
+   16  bash -lc find /mnt/data -maxdepth 5 -type f | sed 's#^#/##' | head -300
+   17  pwd
+   18  /mnt/data
+   19  cd ./mnt/data
+   20  cd /mnt/data
+   21  dir
+   22  dir mnt
+   23  bash -lc find /mnt/data -maxdepth 5 -type f | sed 's#^#/##' | head -300
+   24  bash -lc grep -n -A12 -B2 "function StatLine" /mnt/data/phaseB_package/CO2_2026_WIND_W7_PHASE_B_120_120_OVERLAY_V1/test_tools/Test_CO2_2026_Wind_Freshness_Phase_B_120_120.ps1~
+   25  bash -lc grep -n -A12 -B2 "function StatLine" /mnt/data/phaseB_package/CO2_2026_WIND_W7_PHASE_B_120_120_OVERLAY_V1/test_tools/Test_CO2_2026_Wind_Freshness_Phase_B_120_120.ps1
+   26  grep -n -A12 -B2 "function StatLine" /mnt/data/phaseB_package/CO2_2026_WIND_W7_PHASE_B_120_120_OVERLAY_V1/test_tools/Test_CO2_2026_Wind_Freshness_Phase_B_120_120.ps1~
+   27  grep -n -A12 -B2 "function StatLine" *.ps1
+   28  [200~grafana cli plugins list-remote~
+   29  grafana cli plugins list-remote~
+   30  grafana cli plugins list-remote
+   31  grafana cli -h~
+   32  grafana.exe
+   33  cd C:\Program Files\GrafanaLabs\grafana\bin
+   34  cd "C:\Program Files\GrafanaLabs\grafana\bin"
+   35  grafana cli -h
+   36  dir
+   37  grafana.exe cli -h
+   38  grafana.exe
+   39  dir
+   40  .\grafana
+   41  mosquitto_pub -h 192.168.1.49 -p 1883 -t "co2/ESP32-TEST/cmd/get" -m ""
+   42  [200~mosquitto_sub -h <IP> -p 1883 -t "co2/#" -v
+   43  mosquitto_pub -h <IP> -p 1883 -t "co2/ESP32-TEST/t
+   44  mosquitto_pub -h 192.168.1.49 -p 1883 -t "co2/ESP32-TEST/time/get" -m ""
+   45  mosquitto_sub -h <IP> -t "co2/#" -v
+   46  mosquitto_sub -h 102.168.1.49 -t "co2/#" -v
+   47  exit
+   48  [200~
+   49  pip install scipy shapely
+   50  python
+   51  [200~python -m pip install scipy shapely
+   52  python -m pip install scipy shapely
+   53  pip uninstall scipy shapely
+   54  pip uninstall scipy shapely
+   55  touch .gitignore
+   56  git init
+   57  git status
+   58  git add .gitignore
+   59  git status
+   60  git add .
+   61  git commit -m"MyFirst Commit"
+   62  git config --global user.email "rma@mcb32.ch"
+   63  git config --global user.name "mcb32"
+   64  git commit -m"MyFirst Commit"
+   65  git commit -m"second Commit"
+   66  git commit -m"second Commit"
+   67  git add
+   68  git commit -a
+   69  git commit -a
+   70  2secon commit
+   71  git add
+   72  git status
+   73  git branch .M main
+   74  git branch -M main
+   75  git remote add origin https://github.com/mcb32/Client_2026.git
+   76  git push -u origin main
+   77  git config --global user.email "rma@mcb32.ch"
+   78  git push -u origin main
+   79  git config --global user.name "rma"
+   80  git push -u origin main
+   81  git remote set-url origin https://github.com
+   82  git config --global user.name "mcb32"
+   83  git config --global user.email "rma@mcb32.ch"
+   84  git config --global credential.helper manager
+   85  git init
+   86  git remote remove origin
+   87  git remote add origin https://github.com
+   88  echo -e "*.bak\n*-backups/\n*.lck\n*.kicad_prl\nfp-info-cache" > .gitignore
+   89  git add .
+   90  git commit -m "Erster Commit"
+   91  git branch -M main
+   92  git push -u origin main
+   93  echo "# Client26" >> README.md
+   94  git init
+   95  git add README.md
+   96  git commit -m "first commit"
+   97  git branch -M main
+   98  git remote add origin https://github.com/mcb32/Client26.git
+   99  git push -u origin main
+  100  git remote set-url origin https://github.com/mcb32/Client26.git
+  101  git push -u origin main
+  102  git push -u origin main
+  103  echo "*.zip" >> .gitignore
+  104  echo "Backup/" >> .gitignore
+  105  git push -u origin main
+  106  git rm --cached Client_V01.zip
+  107  git rm -r --cached Backup/
+  108  git add .gitignore
+  109  git commit --amend -m "Erster Commit (ohne ZIP-Backups)"
+  110  git push -u origin main
+  111  git update-ref -d HEAD
+  112  git add .
+  113  git commit -m "Erster Commit ohne Backups"
+  114  git push -u origin main
+  115  git update-ref -d HEAD
+  116  git add .
+  117  git commit -m "Erster Commit ohne Backups B"
+  118  git push -u origin main
+  119  git fetch origin
+  120  git reset --hard origin/main
+  121  git branch --set-upstream-to=origin/main main
+  122  git push -u origin main --force
+  123  git remote set-url origin https://github.com
+  124  git remote -v
+  125  HOST="github"
+  126  TLD="com"
+  127  git remote set-url origin "https://${HOST}.${TLD}/mcb32/Client26.git"
+  128  git remote -v
+  129  git fetch origin
+  130  git reset --hard origin/main
+  131  git branch --set-upstream-to=origin/main main
+  132  git push -u origin main
+  133  git push -u origin main
+  134  git remote -v
+  135  pwd
+  136  history
+  137  history >history_20261130_bash.txt
