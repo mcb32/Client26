@@ -126,6 +126,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "GitHub  23456"
+		(exclude_from_sim no)
+		(at 207.645 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d7b801ba-4025-4543-abfe-b22d0cb077f6")
+	)
 	(wire
 		(pts
 			(xy 44.45 73.66) (xy 44.45 76.2)

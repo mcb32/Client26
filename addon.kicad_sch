@@ -8084,7 +8084,7 @@
 		(body_style 1)
 		(exclude_from_sim yes)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files no)
 		(dnp yes)
 		(uuid "e22f8503-33ea-4f6b-842e-ba556377e841")
@@ -8751,6 +8751,52 @@
 				(path "/a9674b29-b174-4ac5-bfbc-7a2f82e5e7ac"
 					(reference "AUX2")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 34.29 127.635)
+		(size 54.61 42.545)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0e1e7e80-b11b-4f89-9154-fd51be7d2372")
+		(property "Sheetname" "OPV_Sect"
+			(at 34.29 126.9234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "OPV_Sect.kicad_sch"
+			(at 34.29 170.7646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Client_V01"
+				(path "/a9674b29-b174-4ac5-bfbc-7a2f82e5e7ac"
+					(page "16")
 				)
 			)
 		)

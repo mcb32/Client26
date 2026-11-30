@@ -39130,7 +39130,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "50432905-9b5b-4e0e-8b21-30ce00b7d16d")
-		(property "Reference" "U2"
+		(property "Reference" "IC2"
 			(at 148.59 267.3349 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39206,7 +39206,7 @@
 		(instances
 			(project "Client_V01"
 				(path "/155c8288-1349-47bb-8e49-951716875275/be635526-9f03-458e-9930-bc0ca7f5676b/1f0a7f41-11c8-4122-9a3b-243bde466c5f"
-					(reference "U2")
+					(reference "IC2")
 					(unit 1)
 				)
 			)

@@ -9270,7 +9270,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.845 40.005) (xy 156.845 42.545)
+			(xy 156.845 38.735) (xy 156.845 42.545)
 		)
 		(stroke
 			(width 0)
@@ -10780,7 +10780,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 83.185) (xy 158.115 83.185)
+			(xy 140.335 83.185) (xy 165.1 83.185)
 		)
 		(stroke
 			(width 0)
@@ -11850,7 +11850,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 40.005) (xy 156.845 40.005)
+			(xy 170.18 38.735) (xy 156.845 38.735)
 		)
 		(stroke
 			(width 0)
@@ -22489,7 +22489,7 @@
 	)
 	(global_label "V_Batt"
 		(shape input)
-		(at 158.115 83.185 0)
+		(at 165.1 83.185 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -22499,7 +22499,7 @@
 		)
 		(uuid "30b59b2f-e073-49a5-b1e5-f2e1c4feeb9b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.0268 83.185 0)
+			(at 174.0118 83.185 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30056,7 +30056,7 @@
 		(in_pos_files no)
 		(dnp yes)
 		(uuid "7531b5bd-4b79-48ad-b156-01ba714f9d17")
-		(property "Reference" "U6"
+		(property "Reference" "IC9"
 			(at 245.745 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30121,7 +30121,7 @@
 		(instances
 			(project "Client_V01"
 				(path "/155c8288-1349-47bb-8e49-951716875275/be635526-9f03-458e-9930-bc0ca7f5676b/07de6513-44bd-4a62-b553-0f5b6aa7ea54"
-					(reference "U6")
+					(reference "IC9")
 					(unit 1)
 				)
 			)
@@ -34042,7 +34042,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 171.45 40.005 270)
+		(at 170.18 38.735 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34052,7 +34052,7 @@
 		(dnp no)
 		(uuid "cddae9e2-a847-4faa-a8b4-79ebdeb7fdd8")
 		(property "Reference" "TP7"
-			(at 175.895 38.735 90)
+			(at 174.625 37.465 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34063,7 +34063,7 @@
 			)
 		)
 		(property "Value" "I2C_SDA"
-			(at 175.895 40.64 90)
+			(at 174.625 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34074,7 +34074,7 @@
 			)
 		)
 		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
-			(at 171.45 45.085 0)
+			(at 170.18 43.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34085,7 +34085,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 45.085 0)
+			(at 170.18 43.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34096,7 +34096,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 179.07 40.64 0)
+			(at 177.8 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34106,7 +34106,7 @@
 			)
 		)
 		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 171.45 40.005 0)
+			(at 170.18 38.735 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34117,7 +34117,7 @@
 			)
 		)
 		(property "LCSC" "C5277086"
-			(at 175.895 38.735 0)
+			(at 174.625 37.465 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34128,7 +34128,7 @@
 			)
 		)
 		(property "LCSC Part" "C5277086"
-			(at 171.45 40.005 0)
+			(at 170.18 38.735 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
