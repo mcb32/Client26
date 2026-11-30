@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SR5-3V-200-1C
+D SR5-3V-200-1C - 15.6 x 10.6 x 11.8 mm, 3 V, 1 A, SPDT (1 Form C), Signal Relay
+K
+F https://www.sameskydevices.com/product/resource/sr5.pdf
+$ENDCMP
+#
+#End Doc Library

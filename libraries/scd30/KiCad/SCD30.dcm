@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SCD30
+D SENSIRION - SCD30 - GAS SENSOR, CO2, 0.075A/5.5V, 40000PPM
+K
+F https://www.mouser.com/datasheet/2/682/Sensirion_CO2_Sensors_SCD30_Datasheet-1510853.pdf
+$ENDCMP
+#
+#End Doc Library

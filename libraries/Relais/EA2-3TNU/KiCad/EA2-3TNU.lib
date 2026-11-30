@@ -1,0 +1,33 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model EA2-3TNU
+#/1532527/2126615/2.50/10/2/Relay or Contactor
+DEF EA2-3TNU K 0 30 Y Y 1 F N
+F0 "K" 1350 300 50 H V L CNN
+F1 "EA2-3TNU" 1350 200 50 H V L CNN
+F2 "EA25TNU" 1350 100 50 H I L CNN
+F3 "https://content.kemet.com/datasheets/KEM_R7001_EA2_EB2.pdf" 1350 0 50 H I L CNN
+F4 "KEMET, EA2, Relays, Signal, 3 V, 220 V, 250 VAC, 1 A, 75 mOhms, 1 GOhms, 14.2mm, 9.2mm, 5.4mm" 1350 -100 50 H I L CNN "Description"
+F5 "5" 1350 -200 50 H I L CNN "Height"
+F6 "Yageo Group" 1350 -300 50 H I L CNN "Manufacturer_Name"
+F7 "EA2-3TNU" 1350 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "80-EA2-3TNU" 1350 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/KEMET/EA2-3TNU?qs=UeqeubEbzTUJ2uM4AdCNgg%3D%3D" 1350 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "EA2-3TNU" 1350 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/ea2-3tnu/kemet-corporation.html?utm_currency=USD&region=nac" 1350 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X COIL_+_1 1 0 0 200 R 50 50 0 0 P
+X NC_1 2 0 -100 200 R 50 50 0 0 P
+X COM_1 3 0 -200 200 R 50 50 0 0 P
+X NO_1 4 0 -300 200 R 50 50 0 0 P
+X COIL_-_1 5 0 -400 200 R 50 50 0 0 P
+X COIL_-_2 6 1500 -400 200 L 50 50 0 0 P
+X NO_2 7 1500 -300 200 L 50 50 0 0 P
+X COM_2 8 1500 -200 200 L 50 50 0 0 P
+X NC_2 9 1500 -100 200 L 50 50 0 0 P
+X COIL_+_2 10 1500 0 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1300 100 1300 -500 200 -500 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

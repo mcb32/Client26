@@ -1,0 +1,9 @@
+Manufacturer=Yageo Group
+PartNumber=EA2-3TNU
+PartCategory=Relay or Contactor
+PackageCategory=Other
+PinCount=10
+Version=4.3
+Released=2018-04-13 11:17:51
+Downloaded=2026-11-01 10:40:21
+3D=Y
