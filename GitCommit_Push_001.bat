@@ -41,7 +41,7 @@ git push
 echo [3/3B] Auf Server hochgeladen (git push)... Prüfe auf Fehler
 pause
 if errorlevel 1 (
-    echo.
+    echo .
     echo [WARNUNG] Lokal gespeichert, aber Push fehlgeschlagen!
     echo (Pruefe Internetverbindung oder Remote-Einstellungen)
     pause
