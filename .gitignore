@@ -1,7 +1,26 @@
+# --- KiCad automatische Backups & Lock-Dateien ---
 *.bak
 *-backups/
 *.lck
-*.kicad_prl
-fp-info-cache
 *.zip
 Backup/
+*.bck
+*_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# --- KiCad Cache & temporäre Dateien ---
+fp-info-cache
+sym-lib-table~
+fp-lib-table~
+*.000
+*.kicad_prl
+
+# --- eigenen Hilfsskripte ---
+kicad_backup.bat
+gitbash.bat
+
+# --- Betriebssystem-Müll (Windows / macOS) ---
+Thumbs.db
+desktop.ini
+.DS_Store
