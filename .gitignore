@@ -8,6 +8,7 @@ Backup/
 *_autosave-*
 *.kicad_pcb-bak
 *.kicad_sch-bak
+*.kicad_sch_old
 
 # --- KiCad Cache & temporäre Dateien ---
 fp-info-cache
