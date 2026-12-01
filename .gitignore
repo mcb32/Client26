@@ -9,7 +9,7 @@ Backup/
 *.kicad_pcb-bak
 *.kicad_sch-bak
 *.kicad_sch_old
-
+*esp32-thing.stp
 # --- KiCad Cache & temporäre Dateien ---
 fp-info-cache
 sym-lib-table~
