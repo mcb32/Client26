@@ -36,8 +36,10 @@ if errorlevel 1 (
     exit /b
 )
 
-echo [3/3] Auf Server hochladen (git push)...
+echo [3/3]  Auf Server hochladen   (git push)...
 git push
+echo [3/3B] Auf Server hochgeladen (git push)... Prüfe auf Fehler
+pause
 if errorlevel 1 (
     echo.
     echo [WARNUNG] Lokal gespeichert, aber Push fehlgeschlagen!
@@ -45,10 +47,10 @@ if errorlevel 1 (
     pause
     exit /b
 )
-
-echo.
+pause
+echo .
 echo ========================================================
 echo   ERFOLGREICH GESICHERT UND HOCHGELADEN!
 echo ========================================================
-echo.
+echo .
 pause
