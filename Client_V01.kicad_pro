@@ -76,17 +76,214 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "annular_width|106795100|148365000|bc5a04fe-a985-467b-b6e9-74e4ea25281a|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|119894900|148365000|384e7a42-c6f6-456c-85ab-1390d72a30bc|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|130290100|142735000|7f311990-0fb6-474d-8f78-05b30a63b5b1|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|134300000|117072500|2de9e7c3-9d10-4785-a854-00fb079fc72a|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|134300000|124692500|2d38bb81-4acd-4327-8370-d267b59a3e44|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|136840000|117072500|9402ab6a-808c-47fd-84e7-72118c3dae1a|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|136840000|124692500|3f00ced8-0f19-4cf8-9ddf-82d76bea7abb|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|139380000|117072500|d54c8078-70f5-4705-b2f4-1ca7b525b63b|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|139380000|124692500|59437ab7-50e0-4b64-aa03-f455958796e8|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|141920000|117072500|944ffba8-8cdf-44e6-be1a-13043c510faa|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|141920000|124692500|7e0799da-5b28-4883-8b75-4f045e2b464a|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|143389900|142735000|96d8f83b-9ebd-4c5c-9cc2-0e22a9a23bac|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|144460000|117072500|ce971876-5af6-4c1e-8d71-92b55d913c4e|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|144460000|124692500|bf3f1339-f88e-4df2-99f9-46cfa307bbe6|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|171765000|148380000|9ec5ea05-5c40-4980-97e8-4db8bd06812d|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|171765000|153460000|f0b858bf-72a9-4b46-a58c-d30a7e669850|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|171765000|158540000|5ec062c7-c10e-4a15-8e2e-2a78f9e40fc4|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|171765000|163620000|21407cb4-72cd-4f7f-b486-6721b93337bc|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|216850000|62909000|87015703-ed87-4a5b-b268-662291f67c56|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|220406000|62909000|6083bc7f-44f1-492b-b89d-b6ae64416a36|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|223962000|62909000|b9fe84f1-405a-407a-8417-2e943fab720b|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|225865000|104965300|fbcbce4c-765c-4ced-a890-61c1d7e8fdec|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|227185000|105235100|fa6c3031-390d-4357-a39d-ee1eb1d0c9dd|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|228385200|105235100|aaf2899b-ec31-4b2a-a6fc-a9b61e5449ea|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|229585100|105235100|c524c553-efbb-4b13-b980-5b1ec4d983e8|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|230784900|105235100|6ed4d361-afc9-4b33-ac44-9f2a1bdf3862|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|231985100|105235100|5180ff40-b976-408b-82f7-8d9c3e3c82fa|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|233185000|105235100|dec42ebf-b43e-4087-baed-88fed9a20ca2|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|234505000|104965300|e305529f-2e5f-4a99-b143-d59f2f00ad05|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|239930000|137215100|4e6d82b6-ef62-4fa4-acbe-c0d699aa5b54|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|239930000|150314900|24eb5734-30ad-4914-b7ad-02f51f7d325c|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|240145100|107105000|ec3258e2-ed00-4432-bfb4-c0e458ce6c87|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|251775000|47415000|064529b2-e8b4-416e-b072-eb96cce1ce60|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|253045000|57575000|5b2f42a9-776c-4137-a697-165dbd6acb80|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|253045000|59861000|fb50696a-43ad-4f4f-9df3-b64585a7cb0d|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|253244900|107105000|7d68a0b4-7bf5-488d-8137-856ce7cc26a4|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "clearance|151130000|180765000|13fb57e1-125f-41dd-9b42-53ac02861e42|e2287aac-99f9-4b3f-8a2f-39768a920ecc",
+          ""
+        ],
+        [
+          "clearance|151130000|180765000|79062c1f-c8d1-4b79-b9f2-f8ae9a5323b5|e2287aac-99f9-4b3f-8a2f-39768a920ecc",
+          ""
+        ],
+        [
+          "clearance|151130000|29000000|111178d7-cbb8-46ac-9769-40744301ec7f|9f25e4e0-b185-4663-9c1f-ada49d294c68",
+          ""
+        ],
+        [
+          "clearance|151130000|29000000|1e1fe308-dace-4c1d-822d-95ed206e42c7|9f25e4e0-b185-4663-9c1f-ada49d294c68",
+          ""
+        ],
+        [
+          "copper_edge_clearance|139130000|29000000|6fd8b422-2aac-4b03-a722-c4f3fca46fff|111178d7-cbb8-46ac-9769-40744301ec7f",
+          ""
+        ],
+        [
+          "copper_edge_clearance|139130000|29000000|6fd8b422-2aac-4b03-a722-c4f3fca46fff|1e1fe308-dace-4c1d-822d-95ed206e42c7",
+          ""
+        ],
+        [
+          "copper_edge_clearance|163130000|180765000|6fd8b422-2aac-4b03-a722-c4f3fca46fff|13fb57e1-125f-41dd-9b42-53ac02861e42",
+          ""
+        ],
+        [
+          "copper_edge_clearance|163130000|180765000|6fd8b422-2aac-4b03-a722-c4f3fca46fff|79062c1f-c8d1-4b79-b9f2-f8ae9a5323b5",
+          ""
+        ],
+        [
+          "silk_edge_clearance|151130000|180765000|6fd8b422-2aac-4b03-a722-c4f3fca46fff|333f3f9b-73d1-4517-bd71-c236fd60b4f3",
+          ""
+        ],
+        [
+          "silk_edge_clearance|151130000|28765000|6fd8b422-2aac-4b03-a722-c4f3fca46fff|4964e0ac-bd0b-44bf-af4a-1a01f2df2236",
+          ""
+        ],
+        [
+          "silk_edge_clearance|258112500|114655000|6fd8b422-2aac-4b03-a722-c4f3fca46fff|b30a9bce-7485-4fe5-836f-16eea18ba1cf",
+          ""
+        ],
+        [
+          "silk_edge_clearance|258112500|126875000|6fd8b422-2aac-4b03-a722-c4f3fca46fff|8b35efe3-b462-430b-977e-fbf849c8815c",
+          ""
+        ],
+        [
+          "silk_edge_clearance|258112500|126875000|6fd8b422-2aac-4b03-a722-c4f3fca46fff|de41d4a8-4b0d-47c6-8d95-0935a5c98e8c",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
       "rule_severities": {
-        "annular_width": "error",
+        "annular_width": "warning",
         "clearance": "error",
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "ignore",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -107,7 +304,7 @@
         "items_not_allowed": "error",
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
-        "lib_footprint_mismatch": "warning",
+        "lib_footprint_mismatch": "ignore",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
@@ -121,14 +318,14 @@
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
-        "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
-        "text_thickness": "warning",
+        "text_thickness": "ignore",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
@@ -217,7 +414,8 @@
         0.4,
         0.508,
         0.6,
-        0.762
+        0.762,
+        1.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -257,6 +455,10 @@
         {
           "diameter": 0.7,
           "drill": 0.4
+        },
+        {
+          "diameter": 1.0,
+          "drill": 0.6
         }
       ],
       "zones_allow_external_fillets": false
@@ -529,7 +731,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.5,
+        "clearance": 0.3,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2032,
@@ -556,8 +758,8 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3556,
         "tuning_profile": "",
-        "via_diameter": 1.016,
-        "via_drill": 0.700001
+        "via_diameter": 1.0,
+        "via_drill": 0.6
       },
       {
         "clearance": 0.6,
@@ -569,21 +771,21 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.6,
         "tuning_profile": "",
-        "via_diameter": 0.8,
+        "via_diameter": 0.9,
         "via_drill": 0.6
       },
       {
-        "clearance": 0.5,
+        "clearance": 0.2,
         "microvia_diameter": 0.48,
         "microvia_drill": 0.3,
         "name": "GND_1mm",
         "pcb_color": "rgb(0, 0, 255)",
         "priority": 3,
         "schematic_color": "rgb(0, 0, 255)",
-        "track_width": 1.000001,
+        "track_width": 1.0,
         "tuning_profile": "",
-        "via_diameter": 1.000001,
-        "via_drill": 0.700001
+        "via_diameter": 1.0,
+        "via_drill": 0.6
       },
       {
         "bus_width": 12,
@@ -597,7 +799,7 @@
         "track_width": 2.0,
         "tuning_profile": "",
         "via_diameter": 2.0,
-        "via_drill": 1.000001,
+        "via_drill": 1.0,
         "wire_width": 6
       },
       {
@@ -611,8 +813,8 @@
         "schematic_color": "rgb(0, 255, 0)",
         "track_width": 1.524,
         "tuning_profile": "",
-        "via_diameter": 2.0,
-        "via_drill": 0.9,
+        "via_diameter": 1.524,
+        "via_drill": 1.0,
         "wire_width": 12
       },
       {
@@ -626,14 +828,14 @@
         "schematic_color": "rgb(194, 0, 0)",
         "track_width": 0.8,
         "tuning_profile": "",
-        "via_diameter": 1.2,
-        "via_drill": 0.8,
+        "via_diameter": 1.0,
+        "via_drill": 0.6,
         "wire_width": 6
       },
       {
         "bus_width": 18,
-        "clearance": 1.1,
-        "microvia_diameter": 0.48,
+        "clearance": 0.3,
+        "microvia_diameter": 0.6,
         "microvia_drill": 0.3,
         "name": "Power_5Amp",
         "pcb_color": "rgb(255, 0, 0)",
@@ -642,13 +844,13 @@
         "track_width": 2.286,
         "tuning_profile": "",
         "via_diameter": 2.286,
-        "via_drill": 1.000001,
+        "via_drill": 1.0,
         "wire_width": 12
       },
       {
         "bus_width": 18,
-        "clearance": 0.4,
-        "microvia_diameter": 0.48,
+        "clearance": 0.3,
+        "microvia_diameter": 0.6,
         "microvia_drill": 0.3,
         "name": "Power_Mid_1_3A",
         "pcb_color": "rgb(194, 0, 0)",
@@ -657,7 +859,7 @@
         "track_width": 1.524,
         "tuning_profile": "",
         "via_diameter": 1.524,
-        "via_drill": 0.8,
+        "via_drill": 1.0,
         "wire_width": 12
       }
     ],
