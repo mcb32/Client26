@@ -17,4 +17,5 @@
 	(lib (name "Lichtsensor_DFROBOT") (type "KiCad") (uri "${KIPRJMOD}/libraries/Gravity_BH1750F_Licht") (options "") (descr ""))
 	(lib (name "EA2 Relais") (type "KiCad") (uri "${KIPRJMOD}/libraries/Relais/EA2-3TNU/KiCad") (options "") (descr ""))
 	(lib (name "Jumpers_CZ") (type "KiCad") (uri "${KIPRJMOD}/libraries/Jumpers") (options "") (descr ""))
+	(lib (name "CZ_OPVs") (type "KiCad") (uri "${KIPRJMOD}/libraries/OPVs") (options "") (descr ""))
 )

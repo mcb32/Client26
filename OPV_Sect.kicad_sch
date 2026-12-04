@@ -2632,6 +2632,12 @@
 		(uuid "aa64cba9-43b9-41c8-8dff-a4363996c266")
 	)
 	(junction
+		(at 228.6 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b217e3ce-5661-412b-94d8-3ff96f2a000d")
+	)
+	(junction
 		(at 60.325 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3546,6 +3552,16 @@
 			(type default)
 		)
 		(uuid "8a80c669-189b-4261-882f-de0d2c884f8c")
+	)
+	(wire
+		(pts
+			(xy 222.885 77.47) (xy 228.6 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a885a87-d21b-4cbd-85da-c2e7525d4ad6")
 	)
 	(wire
 		(pts
@@ -6317,6 +6333,16 @@
 		)
 		(uuid "cd1a9dc0-8a70-405d-a508-a79885c8a4cd")
 	)
+	(label "M_OPV"
+		(at 229.87 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d64176cc-60ec-4baa-875b-a494b4fd047e")
+	)
 	(global_label "5V_OPV"
 		(shape bidirectional)
 		(at 201.295 101.6 180)
@@ -6406,6 +6432,29 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "M_OPV"
+		(shape bidirectional)
+		(at 222.885 77.47 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "efd9b64d-1bcd-46aa-b063-2f88596ac723")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 212.6804 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -6575,9 +6624,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "16cf3731-f155-4608-bd24-2308c3751091")
 		(property "Reference" "TP29"
@@ -6602,7 +6651,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
 			(at 55.245 133.985 0)
 			(hide yes)
 			(show_name no)
@@ -6686,9 +6735,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "1cb10be7-b5f6-4ec0-ba71-b0a55096eaa3")
 		(property "Reference" "R47"
@@ -6713,7 +6762,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 41.275 164.465 0)
 			(hide yes)
 			(show_name no)
@@ -6735,7 +6784,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 41.275 164.465 0)
 			(hide yes)
 			(show_name no)
@@ -6746,7 +6795,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 41.275 164.465 0)
 			(hide yes)
 			(show_name no)
@@ -6789,9 +6838,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "20af85e4-df47-453c-b920-7baec36248ac")
 		(property "Reference" "TP25"
@@ -6816,7 +6865,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
 			(at 20.955 142.875 0)
 			(hide yes)
 			(show_name no)
@@ -6948,6 +6997,17 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 93.345 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 93.345 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -7118,9 +7178,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "27be3a61-9c1e-455a-a900-f39934179aaa")
 		(property "Reference" "TP35"
@@ -7145,7 +7205,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
 			(at 114.935 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -7229,9 +7289,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "28046dba-ea58-49ba-9b79-20b431f6d77d")
 		(property "Reference" "R37"
@@ -7256,7 +7316,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 113.03 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7278,7 +7338,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 113.03 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7289,7 +7349,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 113.03 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7358,7 +7418,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
 			(at 93.345 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7381,6 +7441,17 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 94.615 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 94.615 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7449,9 +7520,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ea087c0-a7b8-4678-913b-4f0f53729655")
 		(property "Reference" "R30"
@@ -7476,7 +7547,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 79.375 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7498,7 +7569,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 79.375 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7509,7 +7580,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 79.375 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7553,9 +7624,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "40c991cb-33d8-4fba-a7d6-28cb14166197")
 		(property "Reference" "R44"
@@ -7580,7 +7651,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 26.67 147.955 0)
 			(hide yes)
 			(show_name no)
@@ -7602,7 +7673,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 26.67 147.955 0)
 			(hide yes)
 			(show_name no)
@@ -7613,7 +7684,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 26.67 147.955 0)
 			(hide yes)
 			(show_name no)
@@ -7656,9 +7727,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "42c4d4aa-6049-4d8f-adc1-a73a26730d05")
 		(property "Reference" "TP33"
@@ -7683,7 +7754,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
 			(at 111.76 33.655 0)
 			(hide yes)
 			(show_name no)
@@ -7897,6 +7968,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 83.82 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "capacitor/THT/other"
 			(at 83.82 94.615 0)
 			(hide yes)
 			(show_name no)
@@ -8187,7 +8269,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
 			(at 93.98 99.695 0)
 			(hide yes)
 			(show_name no)
@@ -8210,6 +8292,17 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 95.25 97.155 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 95.25 97.155 0)
 			(hide yes)
 			(show_name no)
@@ -8277,9 +8370,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5bbc7fb9-b4d3-4163-9b17-e72728990591")
 		(property "Reference" "TP30"
@@ -8304,7 +8397,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
 			(at 54.61 155.575 0)
 			(hide yes)
 			(show_name no)
@@ -8466,9 +8559,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6446e9b2-3ab5-41b2-8875-525349a6f84e")
 		(property "Reference" "R34"
@@ -8493,7 +8586,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 93.345 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8515,7 +8608,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 93.345 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8526,7 +8619,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 93.345 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8596,7 +8689,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
 			(at 229.87 66.675 0)
 			(hide yes)
 			(show_name no)
@@ -8619,6 +8712,17 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 231.14 69.215 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 231.14 69.215 0)
 			(hide yes)
 			(show_name no)
@@ -8712,7 +8816,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
 			(at 48.895 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -8735,6 +8839,17 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 50.165 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 50.165 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8802,9 +8917,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "6d4140b6-f084-493a-9884-05ac6d5733d1")
 		(property "Reference" "TP34"
@@ -8829,7 +8944,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
 			(at 111.76 60.325 0)
 			(hide yes)
 			(show_name no)
@@ -8913,9 +9028,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "71420e5b-f90f-4c93-a48c-056afa7790eb")
 		(property "Reference" "R41"
@@ -8940,7 +9055,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 142.24 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8962,7 +9077,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 142.24 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8973,7 +9088,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 142.24 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9202,9 +9317,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "778d431a-a2ea-4793-aa87-29585e623386")
 		(property "Reference" "TP28"
@@ -9229,7 +9344,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
 			(at 21.59 164.465 0)
 			(hide yes)
 			(show_name no)
@@ -9555,9 +9670,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "830c464f-109b-44ee-9d6c-723b519430a3")
 		(property "Reference" "R35"
@@ -9582,7 +9697,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 48.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9604,7 +9719,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 48.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9615,7 +9730,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 48.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9961,9 +10076,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e2fb7ec-4763-43ab-83bf-5106ff33517c")
 		(property "Reference" "R38"
@@ -9988,7 +10103,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 111.76 73.025 0)
 			(hide yes)
 			(show_name no)
@@ -10010,7 +10125,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 111.76 73.025 0)
 			(hide yes)
 			(show_name no)
@@ -10021,7 +10136,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 111.76 73.025 0)
 			(hide yes)
 			(show_name no)
@@ -10114,6 +10229,17 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 40.005 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 40.005 128.905 0)
 			(hide yes)
 			(show_name no)
@@ -10264,9 +10390,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "975afec9-b432-4ad2-bf73-55baaafab0e4")
 		(property "Reference" "R29"
@@ -10291,7 +10417,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 94.615 36.195 0)
 			(hide yes)
 			(show_name no)
@@ -10313,7 +10439,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 94.615 36.195 0)
 			(hide yes)
 			(show_name no)
@@ -10324,7 +10450,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 94.615 36.195 0)
 			(hide yes)
 			(show_name no)
@@ -10395,7 +10521,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
 			(at 239.395 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -10418,6 +10544,17 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 240.665 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 240.665 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10485,9 +10622,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "9aae7488-4634-470c-a551-564175d1cbbb")
 		(property "Reference" "TP32"
@@ -10512,7 +10649,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
 			(at 25.4 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10596,9 +10733,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bd3bbd4-153c-4340-8963-779fb668359e")
 		(property "Reference" "R42"
@@ -10623,7 +10760,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 26.67 126.365 0)
 			(hide yes)
 			(show_name no)
@@ -10645,7 +10782,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 26.67 126.365 0)
 			(hide yes)
 			(show_name no)
@@ -10656,7 +10793,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 26.67 126.365 0)
 			(hide yes)
 			(show_name no)
@@ -10700,9 +10837,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c1ff371-447a-41cf-bf79-b1fa82979f7d")
 		(property "Reference" "R40"
@@ -10727,7 +10864,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 128.27 73.025 0)
 			(hide yes)
 			(show_name no)
@@ -10749,7 +10886,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 128.27 73.025 0)
 			(hide yes)
 			(show_name no)
@@ -10760,7 +10897,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 128.27 73.025 0)
 			(hide yes)
 			(show_name no)
@@ -10804,9 +10941,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ec87bcb-e6c9-4d97-a43e-62e46023d24e")
 		(property "Reference" "R32"
@@ -10831,7 +10968,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 32.385 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10853,7 +10990,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 32.385 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10864,7 +11001,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 32.385 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -11121,7 +11258,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
 			(at 38.1 174.625 0)
 			(hide yes)
 			(show_name no)
@@ -11144,6 +11281,17 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 39.37 172.085 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 39.37 172.085 0)
 			(hide yes)
 			(show_name no)
@@ -11211,9 +11359,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a560a73b-8cfb-4f8d-8568-6fdc3d0945d1")
 		(property "Reference" "TP36"
@@ -11238,7 +11386,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
 			(at 159.385 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11322,9 +11470,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa77fe80-ad63-432c-97d9-0adacdf5db59")
 		(property "Reference" "R31"
@@ -11349,7 +11497,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 76.835 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11371,7 +11519,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 76.835 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11382,7 +11530,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 76.835 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11535,9 +11683,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "af0f9262-c19d-4351-b32f-2880589c00b7")
 		(property "Reference" "R43"
@@ -11562,7 +11710,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 42.545 121.285 0)
 			(hide yes)
 			(show_name no)
@@ -11584,7 +11732,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 42.545 121.285 0)
 			(hide yes)
 			(show_name no)
@@ -11595,7 +11743,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 42.545 121.285 0)
 			(hide yes)
 			(show_name no)
@@ -11769,6 +11917,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 93.345 60.325 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "capacitor/THT/other"
 			(at 93.345 60.325 0)
 			(hide yes)
 			(show_name no)
@@ -12443,9 +12602,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d7ecfa34-5bd7-4f3c-b17b-04c433e64b53")
 		(property "Reference" "TP31"
@@ -12470,7 +12629,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
 			(at 56.515 177.165 0)
 			(hide yes)
 			(show_name no)
@@ -12761,7 +12920,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
 			(at 38.735 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -12784,6 +12943,17 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 40.005 150.495 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 40.005 150.495 0)
 			(hide yes)
 			(show_name no)
@@ -12934,9 +13104,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0beeb48-17b1-4e55-bbd8-0a0dba0fe7c9")
 		(property "Reference" "R45"
@@ -12961,7 +13131,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 42.545 142.875 0)
 			(hide yes)
 			(show_name no)
@@ -12983,7 +13153,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 42.545 142.875 0)
 			(hide yes)
 			(show_name no)
@@ -12994,7 +13164,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 42.545 142.875 0)
 			(hide yes)
 			(show_name no)
@@ -13152,9 +13322,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e62cb9bd-8ebe-4087-85ae-ffbd44233cfa")
 		(property "Reference" "R39"
@@ -13179,7 +13349,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 113.665 97.155 0)
 			(hide yes)
 			(show_name no)
@@ -13201,7 +13371,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 113.665 97.155 0)
 			(hide yes)
 			(show_name no)
@@ -13212,7 +13382,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 113.665 97.155 0)
 			(hide yes)
 			(show_name no)
@@ -13256,9 +13426,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e88bdf6c-62aa-4a4a-a7a7-0e0185bdc8f3")
 		(property "Reference" "R46"
@@ -13283,7 +13453,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 25.4 169.545 0)
 			(hide yes)
 			(show_name no)
@@ -13305,7 +13475,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 25.4 169.545 0)
 			(hide yes)
 			(show_name no)
@@ -13316,7 +13486,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 25.4 169.545 0)
 			(hide yes)
 			(show_name no)
@@ -13385,7 +13555,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
 			(at 139.7 78.105 0)
 			(hide yes)
 			(show_name no)
@@ -13408,6 +13578,17 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
+			(at 140.97 75.565 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 140.97 75.565 0)
 			(hide yes)
 			(show_name no)
@@ -13476,9 +13657,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa06bd79-0f14-4759-916e-31d21da52e4e")
 		(property "Reference" "R33"
@@ -13503,7 +13684,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 76.835 94.615 0)
 			(hide yes)
 			(show_name no)
@@ -13525,7 +13706,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 76.835 94.615 0)
 			(hide yes)
 			(show_name no)
@@ -13536,7 +13717,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 76.835 94.615 0)
 			(hide yes)
 			(show_name no)
@@ -13579,9 +13760,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "faf1a285-dca9-4236-b081-f5c99d477f99")
 		(property "Reference" "TP24"
@@ -13606,7 +13787,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:TEST-TH_BD2.54-P1.4_RED"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
 			(at 22.86 121.285 0)
 			(hide yes)
 			(show_name no)
@@ -13690,9 +13871,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "fde6561c-35db-425c-9050-6f54e2612eb4")
 		(property "Reference" "R36"
@@ -13717,7 +13898,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
 			(at 93.345 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -13739,7 +13920,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 93.345 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -13750,7 +13931,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "KiLib_Generator" "resistor/THT"
 			(at 93.345 87.63 0)
 			(hide yes)
 			(show_name no)
