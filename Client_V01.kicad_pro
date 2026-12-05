@@ -52,15 +52,15 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 2.0,
-          "corner_smoothing": 2,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.3,
           "pad_connection": 1,
@@ -150,7 +150,43 @@
           ""
         ],
         [
+          "annular_width|201643750|58215000|8bfd1b27-a45a-40cd-a774-13321a370e2a|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|201787000|71799000|b5e1d800-63be-4be2-91a3-90dbca946e5f|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|203007000|85261000|e2c65293-8bdd-4622-b387-73ce0ff08a7c|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|204183750|58215000|715fe7ce-dd9a-4ea8-a007-87d0dccbc328|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|206723750|58215000|5f83ced4-6839-49d9-94bb-f97f65edcae1|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|209263750|58215000|e824641c-adf8-4a65-a8f3-e3c3d2fea895|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|211803750|58215000|1e4bc9de-7a68-4836-bd69-e573b4dde51c|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|214343750|58215000|94a7ac27-7ab3-4220-be60-a506e6fcee4f|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
           "annular_width|216850000|62909000|87015703-ed87-4a5b-b268-662291f67c56|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|216883750|58215000|80acb994-3901-4710-b3f7-e358c3475006|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -159,6 +195,10 @@
         ],
         [
           "annular_width|223962000|62909000|b9fe84f1-405a-407a-8417-2e943fab720b|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|223962000|72434000|f2051b90-c7ad-416b-bf56-98b83d2929fc|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -175,6 +215,10 @@
         ],
         [
           "annular_width|229585100|105235100|c524c553-efbb-4b13-b980-5b1ec4d983e8|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|229677000|72611000|ed5a6874-096e-42ae-83c6-0dea165aa849|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -219,6 +263,30 @@
         ],
         [
           "annular_width|253244900|107105000|7d68a0b4-7bf5-488d-8137-856ce7cc26a4|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|227185000|105235100|fa6c3031-390d-4357-a39d-ee1eb1d0c9dd|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|228385200|105235100|aaf2899b-ec31-4b2a-a6fc-a9b61e5449ea|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|229585100|105235100|c524c553-efbb-4b13-b980-5b1ec4d983e8|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|230784900|105235100|6ed4d361-afc9-4b33-ac44-9f2a1bdf3862|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|231985100|105235100|5180ff40-b976-408b-82f7-8d9c3e3c82fa|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|233185000|105235100|dec42ebf-b43e-4087-baed-88fed9a20ca2|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -272,6 +340,18 @@
         [
           "silk_edge_clearance|258112500|126875000|6fd8b422-2aac-4b03-a722-c4f3fca46fff|de41d4a8-4b0d-47c6-8d95-0935a5c98e8c",
           ""
+        ],
+        [
+          "starved_thermal|218882000|83105900|90a81c81-1f31-4759-8989-a184996e8e7b|fc6a68f6-8145-4510-98df-dfb9e9f2c3f3|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|218882000|83105900|90a81c81-1f31-4759-8989-a184996e8e7b|fc6a68f6-8145-4510-98df-dfb9e9f2c3f3|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|234503000|78279900|90a81c81-1f31-4759-8989-a184996e8e7b|33e490a2-f967-4738-86f0-2fba93bd3436|B.Cu",
+          ""
         ]
       ],
       "meta": {
@@ -297,7 +377,7 @@
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
         "hole_to_hole": "error",
-        "holes_co_located": "warning",
+        "holes_co_located": "ignore",
         "invalid_outline": "error",
         "isolated_copper": "warning",
         "item_on_disabled_layer": "error",
@@ -359,7 +439,7 @@
         "min_track_width": 0.127,
         "min_via_annular_width": 0.09,
         "min_via_diameter": 0.48,
-        "solder_mask_to_copper_clearance": 0.15,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -804,7 +884,7 @@
       },
       {
         "bus_width": 18,
-        "clearance": 1.0,
+        "clearance": 0.6,
         "microvia_diameter": 0.48,
         "microvia_drill": 0.3,
         "name": "GND_Earth",
@@ -1325,7 +1405,7 @@
         "uuid": "a9674b29-b174-4ac5-bfbc-7a2f82e5e7ac"
       }
     ],
-    "used_designators": "U1-13,TP1-131,TP5002-5003,IC1-3,J1-35,J445,R1-47,BRD1,USB_C1_to_AKKU1,CC1-3,USB_A_From_AKKU1-2,#PWR1-105,X1,C1-39,JP1-20,JP95-96,BR1-3,USB_A_CLIENTxx1,USB_C1_Input1,BR_U1,BR_U9-10,N1,Relais1-2,D1-27,Modbus1-2,USB_to_Geiger1,USB_A_Geiger1,F1-3,RX1-2,H1-12,P2J1-5,LED1-5,LED7,K1-7,Q1-11,CN1,PS2-7,ps1,ps4,TP_Sol_GND1,JMP2-11,J_SCD1,J_SCD31,USB_to_Client1-2,P1,USB_Male1,S1,SW1-3,5V_USB2_Client1-2,RESET1-2,5V_Solar_ON1,GEIGER1,CP1,CP95,RLY1,TX1,USB1-8,USB_TAFem1,Rel3_ON1,USB_C1-2,SDA1,8P_IN_to_PC1-2,Reset_Sys1,Sys_Reset1-2,VUSB_Geig1,5V_AKKU_ON1-2,USB_A_CLIENT1-2,BR_R1-2,I2C_SCL_ON1,I2C_SDA_ON1,PWM1,RDY1,SCL1,SEL1,JMP_Light1,Jmp_Pow_Geiger1,JMP_T_HUM1,SDA_ON1,Ext_Reset1,LightSens1,MOD1-3,Modbus_1-2,ProJ1-2,Rel1-3",
+    "used_designators": "U1-13,TP1-131,TP5002-5003,IC1-3,J1-35,J445,R1-47,BRD1,USB_C1_to_AKKU1,CC1-3,USB_A_From_AKKU1-2,#PWR1-109,X1,C1-39,JP1-20,JP95-96,BR1-3,USB_A_CLIENTxx1,USB_C1_Input1,BR_U1,BR_U9-10,N1,Relais1-2,D1-27,Modbus1-2,USB_to_Geiger1,USB_A_Geiger1,F1-3,RX1-2,H1-12,P2J1-5,LED1-5,LED7,K1-7,Q1-11,CN1,PS2-7,ps1,ps4,TP_Sol_GND1,JMP2-11,J_SCD1,J_SCD31,USB_to_Client1-2,P1,USB_Male1,S1,SW1-3,5V_USB2_Client1-2,RESET1-2,5V_Solar_ON1,GEIGER1,CP1,CP95,RLY1,TX1,USB1-8,USB_TAFem1,Rel3_ON1,USB_C1-2,SDA1,8P_IN_to_PC1-2,Reset_Sys1,Sys_Reset1-2,VUSB_Geig1,5V_AKKU_ON1-2,USB_A_CLIENT1-2,BR_R1-2,I2C_SCL_ON1,I2C_SDA_ON1,PWM1,RDY1,SCL1,SEL1,JMP_Light1,Jmp_Pow_Geiger1,JMP_T_HUM1,SDA_ON1,Ext_Reset1,LightSens1,MOD1-3,Modbus_1-2,ProJ1-2,Rel1-3",
     "variants": []
   },
   "sheets": [

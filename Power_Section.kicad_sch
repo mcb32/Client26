@@ -37844,7 +37844,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2903232"
 			(at 120.015 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -38116,7 +38116,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C58725"
 			(at 135.255 110.49 0)
 			(hide yes)
 			(show_name no)
