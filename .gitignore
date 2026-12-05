@@ -25,3 +25,8 @@ gitbash.bat
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Trash und Backups
+trash/
+Client_V01-backups/
+*_restore_backup_*/
