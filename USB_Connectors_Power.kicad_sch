@@ -2887,12 +2887,6 @@
 		(uuid "c568cf4b-bc3a-45c6-97a9-3540b915b846")
 	)
 	(junction
-		(at 33.02 47.625)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ca679bf9-0128-4ba9-a791-54d04a518916")
-	)
-	(junction
 		(at 76.835 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3237,16 +3231,6 @@
 			(type default)
 		)
 		(uuid "7f51e3cb-d882-4142-8d09-a5a012e6eeb2")
-	)
-	(wire
-		(pts
-			(xy 13.97 47.625) (xy 33.02 47.625)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fa404d2-1eed-4ab4-8145-99d1e2b6cb5b")
 	)
 	(wire
 		(pts
@@ -10281,6 +10265,26 @@
 			"PB2CNHyLqbtNZWF7jKuqyv8HoCH+aEQ54eYAAAAASUVORK5CYII="
 		)
 	)
+	(label "Net-(J3-D+)"
+		(at 53.34 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1851676a-21cd-4789-830c-8c5ba498d301")
+	)
+	(label "Net-(J3-D-)"
+		(at 63.5 29.845 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "32cce164-0f62-450c-80c9-44c32810a101")
+	)
 	(label "5V_from_USB_CONN"
 		(at 60.325 55.245 90)
 		(effects
@@ -10291,6 +10295,36 @@
 		)
 		(uuid "5d74d6cc-8838-4087-81a0-d9f537d509ee")
 	)
+	(label "Net-(J3-D+)"
+		(at 53.34 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b94c245-4b9a-4835-97c3-860dd2228df5")
+	)
+	(label "Net-(J3-Shield)"
+		(at 43.18 74.93 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "75afaf88-99e7-4ff3-a59c-fc1efaba0e3f")
+	)
+	(label "Net-(J3-D-)"
+		(at 63.5 29.845 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "96fd9836-f571-4120-a641-4d5e1bcab97a")
+	)
 	(label "5V_A_USB_IN"
 		(at 71.12 30.48 0)
 		(effects
@@ -10300,6 +10334,46 @@
 			(justify left bottom)
 		)
 		(uuid "ac4a372e-0045-44a4-a91b-5e486bf03cfd")
+	)
+	(label "Net-(J3-Shield)"
+		(at 43.18 74.93 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bb971f63-22ec-44be-983f-ac6b86c46197")
+	)
+	(label "Net-(J3-D+)"
+		(at 53.34 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd4d5fef-ad53-4aeb-8e42-eca097e31656")
+	)
+	(label "Net-(J3-D-)"
+		(at 63.5 29.845 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d80c6c6f-7f51-4abf-be94-dc792648158e")
+	)
+	(label "Net-(J3-Shield)"
+		(at 43.18 74.93 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ee9110a3-253d-4686-9229-e8f509b960f2")
 	)
 	(global_label "5V_A"
 		(shape bidirectional)
@@ -10830,7 +10904,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "286b21e6-094e-4a30-af56-733ae500154b")
-		(property "Reference" "USB5"
+		(property "Reference" "USB_IN_2"
 			(at 44.45 29.845 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10934,7 +11008,7 @@
 		(instances
 			(project "Client_V01"
 				(path "/155c8288-1349-47bb-8e49-951716875275/be635526-9f03-458e-9930-bc0ca7f5676b/1f0a7f41-11c8-4122-9a3b-243bde466c5f/081c4fa0-e13e-4da3-9a48-a956f645597e"
-					(reference "USB5")
+					(reference "USB_IN_2")
 					(unit 1)
 				)
 			)
@@ -12032,8 +12106,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a52f7493-97cc-41a0-8b6d-a06da2eddf44")
-		(property "Reference" "J3"
-			(at 37.465 58.42 0)
+		(property "Reference" "USB_IN_1"
+			(at 43.18 55.245 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12114,7 +12188,7 @@
 		(instances
 			(project "Client_V01"
 				(path "/155c8288-1349-47bb-8e49-951716875275/be635526-9f03-458e-9930-bc0ca7f5676b/1f0a7f41-11c8-4122-9a3b-243bde466c5f/081c4fa0-e13e-4da3-9a48-a956f645597e"
-					(reference "J3")
+					(reference "USB_IN_1")
 					(unit 1)
 				)
 			)
